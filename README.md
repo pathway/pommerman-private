@@ -48,3 +48,7 @@
   - blast timer
 - want to optimize handling of all cases
 
+### communication
+- papers
+- differentiable communications
+- how to boil down the comm problem
