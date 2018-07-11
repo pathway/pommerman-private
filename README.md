@@ -35,3 +35,11 @@
 - build in elemental domain knowledge
   - spatial proximity, concept of direction+distance
 - allow for near-perfect performance on sub-problems
+
+
+### dealing with changing parameters
+- changing parmas
+  - blast radius
+  - blast timer
+- want to optimize handling of all cases
+
