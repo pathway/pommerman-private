@@ -3,10 +3,15 @@
 - soften the layers (with gaussian process prediction? or pre-built cnns)
 - add directional layers ('closest item of kind')
 - add distance layers ('distance to closest item of kind')
+- something about centers of mass?
 
 ### multiagent
 - primary strategy is separate internal agents for sub-problems
 - meta-agent learns over these (from n_agents * n_q_values TO q_values but how?)
+- how to learn over multiple agents?
+
+### higher level strategies
+- how to abstract away actions?
 
 ### rewards
 - separate the goals (kill enemy, avoid bombs, whatever else)
