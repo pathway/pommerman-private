@@ -1,6 +1,6 @@
 ### features
 - layers for each item type
-- soften the layers (with gaussian process)
+- soften the layers (with gaussian process prediction? or pre-built cnns)
 - add directional layers ('closest item of kind')
 - add distance layers ('distance to closest item of kind')
 
@@ -12,11 +12,23 @@
 - separate the goals (kill enemy, avoid bombs, whatever else)
 - train specific agent on each goal, with obs as the softened layers
 
+### env generalization
+- start with smaller board, generalize to larger
+- multiscale cnn generalization
+
 ### training
 - train super simple and/or ultra-highly regularized learning to subtasks
-- start with smaller board, generalize to larger
 - finally, train metagent on all sub-agents
-  - tournaments determine relative order
+- tournaments determine relative order
+
+### memory
+- remember what we saw at each layer
+- maintain an evidence matrix
+  - gaussian
+- represents belief state
+- observations write to this state, and then they decay away over time
+- decay is built with gaussian predictor of where we think it would go
+- 
 
 ### goal
 - make the learning task very simple
