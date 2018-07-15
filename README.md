@@ -1,3 +1,5 @@
+see wiki https://github.com/pathway/pommerman-private/wiki
+
 ### features
 - layers for each item type
 - soften the layers (with gaussian process prediction? or pre-built cnns)
